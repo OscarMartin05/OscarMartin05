@@ -60,12 +60,8 @@ I am passionate about Machine Learning, Data Engineering, Computer Vision and Bi
 
 📈 Stock Market Analytics with Spark & MLflow
 
-📡 IoT REST API
-
 ---
 
 ## 📫 Contact
 
 📧 martingarciaoscar88@gmail.com
-
-💼 LinkedIn
